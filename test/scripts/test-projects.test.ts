@@ -420,6 +420,7 @@ describe("scripts/test-projects changed-target routing", () => {
         "scripts/e2e/lib/openwebui/http-probe.mjs",
         ["test/e2e/qa-lab/runtime/openwebui-probe.e2e.test.ts"],
       ],
+      ["scripts/e2e/lib/text-file-utils.mjs", ["test/scripts/e2e-text-file-utils.test.ts"]],
       [
         "scripts/e2e/lib/plugins/npm-registry-server.mjs",
         ["test/scripts/plugins-assertions.test.ts"],
@@ -473,6 +474,7 @@ describe("scripts/test-projects changed-target routing", () => {
         "scripts/e2e/lib/config-reload/assert-log.mjs",
         ["test/scripts/e2e-mock-config-limits.test.ts"],
       ],
+      ["scripts/e2e/lib/env-limits.mjs", ["test/scripts/e2e-helper-env-limits.test.ts"]],
       [
         "scripts/e2e/lib/docker-stats/assert-resource-ceiling.mjs",
         ["test/scripts/docker-stats-resource-ceiling.test.ts"],
@@ -493,6 +495,7 @@ describe("scripts/test-projects changed-target routing", () => {
         "scripts/e2e/lib/fixture.mjs",
         ["test/scripts/fixture-config.test.ts", "test/scripts/fixtures-workspace.test.ts"],
       ],
+      ["scripts/e2e/lib/fixtures/config.mjs", ["test/scripts/fixture-config.test.ts"]],
       [
         "scripts/e2e/lib/kitchen-sink-plugin/sweep.sh",
         ["test/scripts/kitchen-sink-plugin-assertions.test.ts"],
@@ -622,6 +625,7 @@ describe("scripts/test-projects changed-target routing", () => {
       ["scripts/e2e/mcp-channels-seed.ts", ["test/scripts/docker-e2e-seeds.test.ts"]],
       ["scripts/e2e/docker-openai-seed.ts", ["test/scripts/docker-e2e-seeds.test.ts"]],
       ["scripts/e2e/mcp-code-mode-gateway-seed.ts", ["test/scripts/docker-e2e-seeds.test.ts"]],
+      ["scripts/e2e/mock-openai-server.mjs", ["test/scripts/e2e-mock-config-limits.test.ts"]],
       [
         "scripts/e2e/cron-mcp-cleanup-docker.sh",
         [
@@ -700,6 +704,7 @@ describe("scripts/test-projects changed-target routing", () => {
         ],
       ],
       ["scripts/e2e/npm-telegram-live-docker.sh", ["test/scripts/npm-telegram-live.test.ts"]],
+      ["scripts/e2e/npm-telegram-live-runner.ts", ["test/scripts/npm-telegram-live.test.ts"]],
       [
         "scripts/e2e/multi-node-update-docker.sh",
         ["test/scripts/docker-build-helper.test.ts", "test/scripts/docker-e2e-plan.test.ts"],
@@ -755,6 +760,10 @@ describe("scripts/test-projects changed-target routing", () => {
       ],
       [
         "scripts/e2e/lib/plugin-update/probe.mjs",
+        ["test/scripts/plugin-update-unchanged-docker.test.ts"],
+      ],
+      [
+        "scripts/e2e/lib/plugin-update/registry-server.mjs",
         ["test/scripts/plugin-update-unchanged-docker.test.ts"],
       ],
       [
