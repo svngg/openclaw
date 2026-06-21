@@ -34,7 +34,3 @@ declare module "../../scripts/ci-changed-scope.mjs" {
     runFullInstallSmoke: boolean;
   };
 }
-
-declare module "../../scripts/lib/windows-taskkill.mjs" {
-  export function resolveWindowsTaskkillPath(env?: NodeJS.ProcessEnv): string;
-}
